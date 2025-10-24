@@ -1,0 +1,4 @@
+# enironment variable
+.env
+
+/node_modules
